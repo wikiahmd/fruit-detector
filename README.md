@@ -2,7 +2,7 @@
 
 Upload a photo and the app draws bounding boxes around **apples, bananas and oranges**, with a confidence slider and a table of detections.
 
-- **Live app:** https://YOUR-APP.streamlit.app  <!-- replace after deploying -->
+- **Live app:** https://fruit-detector-vnmk98v2xsmquwqjpqjlzk.streamlit.app  
 - **Model:** YOLOv8n (COCO-pretrained) fine-tuned for 25 epochs with `ultralytics`
 - **Dataset:** [Fruit Detection v1](https://universe.roboflow.com/fruit-onxba/fruit-detection-skagr/dataset/1) — Roboflow Universe, CC BY 4.0 (627 train / 60 valid / 30 test, 3 classes)
 
