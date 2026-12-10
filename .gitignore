@@ -1,0 +1,8 @@
+data/
+runs/
+*.log
+__pycache__/
+yolov8n.pt
+yolo11n.pt
+fruit_data.yaml
+make_nb.py
